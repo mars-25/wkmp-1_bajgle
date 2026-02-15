@@ -1,4 +1,4 @@
-"""Bajgle"""
+"""Bajgle, autor: Al Sweigart"""
 
 import random
 
